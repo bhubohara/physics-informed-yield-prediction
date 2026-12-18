@@ -1,0 +1,10 @@
+# Dataset files
+Datasets/
+
+# Previous Git repository backup
+.git_backup/
+
+# Python and Jupyter temporary files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
