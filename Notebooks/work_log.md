@@ -42,7 +42,7 @@ I evaluated the model using BER, ROC AUC, and failure detection at a 5% false-al
 
 ## Results
 
-Model ----------------| BER ---| ROC AUC ----| Failures Caught at ≤5% FAR |
+Model ----------------| BER ---| ROC AUC ----  | Failures Caught at ≤5% FAR |
 
 Baseline -------------| 0.5000 | 0.5000 -------| 0/26 |
 Logistic Regression --| 0.5079 | 0.5531 -------|0/26 |
@@ -58,3 +58,36 @@ The logistic regression model achieved a slightly higher ROC AUC than the baseli
 ## Next Step
 
 Compare at least three machine learning models and explore different approaches to handling missing values and class imbalance in Task 3.
+
+
+
+## December 20, 2026 — Task 3: Model Comparison
+
+**Notebook:** `2_SecomModeling.ipynb`
+
+## Work Completed
+
+I trained and compared three machine learning models: Logistic Regression, Random Forest, and Histogram Gradient Boosting. I used the same chronological 70/30 train-test split and handled missing values and class imbalance.
+
+I evaluated all three models using BER, ROC AUC, and failures detected at a 5% false-alarm limit.
+
+## Results
+
+| Model----------------- | BER ---| ROC AUC | Failures Caught at ≤5% FAR |
+
+| Majority Baseline -----| 0.5000 | 0.5000 ---| 0/26 |
+| Logistic Regression ---| 0.5079 | 0.5531 ---| 0/26 |
+| Random Forest ---------| 0.5000 | 0.4841 ---| 0/26 |
+| Gradient Boosting -----| 0.5000 | 0.4898 ---| 2/26 |
+
+The failure-detection results were calculated retrospectively using the test ROC curves. Gradient Boosting detected 2 failures with 19 false alarms (4.27% FAR).
+
+## Challenges and Observations
+
+None of the three models improved BER over the majority baseline. Logistic Regression achieved the highest ROC AUC, but failure detection remained poor.
+
+I compared the unsuccessful results and documented the limitation of selecting operating points using test labels.
+
+## Next Step
+
+Investigate feature selection using approximately 40 sensor features, applying it only to training data to avoid leakage. Then continue with Task 4 to compare chronological and random splits and evaluate the effects of data leakage.
