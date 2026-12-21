@@ -30,8 +30,6 @@ The dataset has many missing values and is highly imbalanced. Although the basel
 
 Train a regularized logistic regression model using a chronological 70/30 split.
 
-
-
 ## December 19, 2026 — Task 2: Logistic Regression Modeling
 
 **Notebook:** 2_SecomModeling.ipynb
@@ -44,7 +42,7 @@ I evaluated the model using BER, ROC AUC, and failure detection at a 5% false-al
 
 ## Results
 
-Model ----------------| BER ---| ROC AUC ----  | Failures Caught at ≤5% FAR |
+Model ----------------| BER ---| ROC AUC ---- | Failures Caught at ≤5% FAR |
 
 Baseline -------------| 0.5000 | 0.5000 -------| 0/26 |
 Logistic Regression --| 0.5079 | 0.5531 -------|0/26 |
@@ -60,9 +58,6 @@ The logistic regression model achieved a slightly higher ROC AUC than the baseli
 ## Next Step
 
 Compare at least three machine learning models and explore different approaches to handling missing values and class imbalance in Task 3.
-
-
-
 
 ## December 20, 2026 — Task 3: Model Comparison
 
@@ -94,8 +89,6 @@ I compared the unsuccessful results and documented the limitation of selecting o
 ## Next Step
 
 Investigate feature selection using approximately 40 sensor features, applying it only to training data to avoid leakage. Then continue with Task 4 to compare chronological and random splits and evaluate the effects of data leakage.
-
-
 
 ## December 21, 2026 — Task 4: Data Leakage and Sensor Stability
 
