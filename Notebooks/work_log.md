@@ -30,9 +30,11 @@ The dataset has many missing values and is highly imbalanced. Although the basel
 
 Train a regularized logistic regression model using a chronological 70/30 split.
 
+
+
 ## December 19, 2026 — Task 2: Logistic Regression Modeling
 
-**Notebook:** `2_SecomModeling.ipynb`
+**Notebook:** 2_SecomModeling.ipynb
 
 ## Work Completed
 
@@ -61,9 +63,10 @@ Compare at least three machine learning models and explore different approaches 
 
 
 
+
 ## December 20, 2026 — Task 3: Model Comparison
 
-**Notebook:** `2_SecomModeling.ipynb`
+**Notebook:** 2_SecomModeling.ipynb
 
 ## Work Completed
 
@@ -91,3 +94,32 @@ I compared the unsuccessful results and documented the limitation of selecting o
 ## Next Step
 
 Investigate feature selection using approximately 40 sensor features, applying it only to training data to avoid leakage. Then continue with Task 4 to compare chronological and random splits and evaluate the effects of data leakage.
+
+
+
+## December 21, 2026 — Task 4: Data Leakage and Sensor Stability
+
+**Notebook:** 3_SecomLeakage.ipynb
+
+## Work Completed
+
+I compared chronological and random splits using Logistic Regression. I also compared correct and leaky preprocessing using 40 selectedfeatures. I repeated the experiments using five seeds and checked the stability of the top 10 sensors using 20 bootstrap samples.
+
+## Results
+
+| Experiment -----------| BER Mean| BER Std | ROC AUC Mean | AUC Std |
+
+| Chronological =-------| 0.5079 --| 0.0000 | 0.5531 ------| 0.0000 |
+| Random ---------------| 0.4160 --| 0.0260 | 0.6551 ------| 0.0424 |
+| Correct 40 Features --| 0.4619 --| 0.0000 | 0.5445 ------| 0.0000 |
+| Leaky 40 Features ----| 0.3469 --| 0.0000 | 0.7209 ------| 0.0000 |
+
+## Challenges and Observations
+
+Selecting 40 features improved BER but slightly reduced ROC AUC. I compared training-only preprocessing with preprocessing performed before splitting. Data leakage reduced BER by 0.1150 and increased ROC AUC by 0.1764, making the model appear better.
+
+Only the random split produced different results across seeds. I also found that most selected sensors were unstable. Sensor 59 was the most consistent, appearing in 19 out of 20 samples (95%).
+
+## Next Step
+
+Implement the Scheil simulator, generate 500 simulated crystals, and compare straight-line interpolation with Scheil curve fitting.
