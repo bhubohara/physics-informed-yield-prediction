@@ -116,3 +116,38 @@ Only the random split produced different results across seeds. I also found that
 ## Next Step
 
 Implement the Scheil simulator, generate 500 simulated crystals, and compare straight-line interpolation with Scheil curve fitting.
+
+## December 21, 2026 : Scheil Simulation and Physics Fit
+
+**Notebook:** 4_ScheilSimulation.ipynb
+
+## Work Completed
+
+I simulated 500 crystals using the Scheil equation and calculated their true yield. I sampled four fixed positions from each crystal and added log-normal measurement noise.
+
+I used linear interpolation and Scheil curve fitting to estimate yield. I then randomly shifted the actual measurement positions by up to ±0.1 and repeated both experiments using the same noise factors.
+
+## Results
+
+| Method | MAE | RMSE | Bias |
+
+| Linear Interpolation | 0.1859 | 0.2508 | -0.1534 |
+| Scheil Fitting | 0.0771 | 0.1414 | 0.0352 |
+| Shifted Linear Interpolation | 0.1203 | 0.1858 | -0.0370 |
+| Shifted Scheil Fitting | 0.0969 | 0.1710 | 0.0790 |
+
+## Challenges and Observations
+
+Linear interpolation had issues modeling the nonlinear impurity
+profiles. I used signed-log Scheil curve fitting for positive
+and negative impurities.
+All 500 Scheil fittings successfully completed in both experiments.
+Scheil fitting had smaller MAE and RMSE, but became less accurate
+in case of changing positions of measurements. Linear interpolation
+became more accurate when positions of measurements were shifted.
+
+## Next Step
+
+Generation of 80 realistic crystals and comparison of conventional
+machine learning methods, pretrained neural networks and physics-informed
+approaches against median model.
