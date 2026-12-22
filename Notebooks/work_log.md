@@ -151,3 +151,20 @@ became more accurate when positions of measurements were shifted.
 Generation of 80 realistic crystals and comparison of conventional
 machine learning methods, pretrained neural networks and physics-informed
 approaches against median model.
+
+December 22, 2026 – Task 6: Physics-Informed Machine Learning
+Notebook: 5_PhysicsInformedML.ipynb
+Work Completed
+I generated 500 simulated and 80 realistic simulated crystals. I used 60 realistic crystals for training and 20 for testing. I replaced 80% of the net melt impurity values with the training median.
+
+I compared a median baseline, Random Forest, a pretrained and fine-tuned neural network, and a hybrid model using approximate Scheil predictions.
+Results
+Model MAE RMSE Bias
+Median Baseline 0.2115 0.3757 0.1421
+Random Forest 0.2329 0.3460 0.0494
+Fine-tuned Neural Network 0.2664 0.3485 -0.0227
+Hybrid Model 0.2298 0.3427 0.0429
+Challenges and Observations
+During the first attempt, fine-tuning stopped after one iteration. I checked the weight changes and increased the stopping patience. The second attempt completed 40 iterations, reducing the training loss from 0.029831 to 0.028974.
+
+The hybrid model reduced RMSE by 8.80% compared with the median baseline. However, none of the trained models improved MAE. Replacing 80% of the input values with the median made it difficult to distinguish crystals with different yields.
