@@ -1,3 +1,13 @@
+e512fe9 | 2026-12-23 | Resolve merge conflicts and organize final research files
+9733228 | 2026-12-23 |  organized files
+fe28c09 | 2026-12-22 | Delete Notebooks/Yield_Prediction.pptx
+1140ab1 | 2026-12-22 | Delete Notebooks/write-up.pdf
+b5d42d9 | 2026-12-22 | Delete Notebooks/work_log.md
+1312b88 | 2026-12-22 | Resolve merge conflict and retain yield prediction presentation
+97590c5 | 2026-12-22 | ppt file
+5d26959 | 2026-12-22 | Delete Notebooks/Yield_Prediction_Explained.pptx
+545cb32 | 2026-12-22 | Delete Notebooks/Yield_Study_Checks.zip
+a558c7b | 2026-12-22 | Complete yield prediction research with final report, experiments and presentation
 dbed3ca | 2026-12-22 |  physicsInfoMl and work log
 d0a9eeb | 2026-12-22 | crystal generation, median baseline and Random Forest regression
 72afdf0 | 2026-12-21 |  Complete scheil simulation, yield estimation and position error analysis, worklog
