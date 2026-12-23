@@ -1,0 +1,14 @@
+dbed3ca | 2026-12-22 |  physicsInfoMl and work log
+d0a9eeb | 2026-12-22 | crystal generation, median baseline and Random Forest regression
+72afdf0 | 2026-12-21 |  Complete scheil simulation, yield estimation and position error analysis, worklog
+1ddd258 | 2026-12-21 |  In progress crystal simula and linear inter
+a003d5a | 2026-12-21 |   Scheil Simulation and Physics Fit
+b1c3474 | 2026-12-21 | worklog
+6e8087f | 2026-12-21 | Data leakage and optional sensor stability
+08758df | 2026-12-20 | work.log 20 dec
+1f2cc13 | 2026-12-20 | model comparison
+fb9e1ef | 2026-12-19 | work_log
+402daec | 2026-12-19 | Complete  logistic regression baseline evaluation
+261a8d5 | 2026-12-19 | Complete Task 2 logistic regression baseline evaluation
+cb25ffa | 2026-12-18 | task 1
+cfc6e9e | 2026-12-18 | task 1
